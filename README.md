@@ -1,16 +1,41 @@
-## Hi there 👋
+# Ricardo Morán Ávila
 
-<!--
-**a01661056/a01661056** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Robotics & Digital Systems Engineering @ Tecnológico de Monterrey CCM
 
-Here are some ideas to get you started:
+Focused on FPGA, embedded systems, and real-time hardware/software integration  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Skills & Interests
+- FPGA Design (VHDL)
+- Embedded Systems
+- IoT Architectures
+- Real-Time Systems
+- C++ / Data Structures
+- Backend Development (FastAPI)
+- Frontend (Next.js)
+
+---
+
+## Projects
+
+### FPGA Real-Time Baseball Simulator
+- DE10-Lite FPGA + VHDL
+- 31-state FSM, VGA rendering, UART communication
+- Real-time sensor integration
+
+### IoT Distributed Smart Home System
+- Arduino + MQTT + FastAPI + MySQL + Next.js
+- Real-time monitoring and control system
+- Distributed architecture with event-driven design
+
+### Graph-Based Exploration Game Engine
+- C++ game engine using custom data structures
+- BFS and Dijkstra pathfinding
+- Modular and theme-agnostic design
+
+---
+
+## Contact
+- LinkedIn: https://linkedin.com/in/ricardo-moran-avila
+- Email: a01661056@tec.mx
