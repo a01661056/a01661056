@@ -1,41 +1,52 @@
 # Ricardo Morán Ávila
 
-Robotics & Digital Systems Engineering @ Tecnológico de Monterrey CCM
+### Robotics & Digital Systems Engineering @ Tecnológico de Monterrey
 
-Focused on FPGA, embedded systems, and real-time hardware/software integration  
+Focused on embedded systems, microcontroller firmware, FPGA design, and real-time hardware/software integration.
 
 ---
 
-## Skills & Interests
-- FPGA Design (VHDL)
+### Interests
+
 - Embedded Systems
-- IoT Architectures
+- Digital Hardware Design
+- FPGA Development (VHDL)
 - Real-Time Systems
-- C++ / Data Structures
-- Backend Development (FastAPI)
-- Frontend (Next.js)
+- Computer Vision
+- Robotics Systems
 
 ---
 
-## Projects
+### Featured Projects
 
-### FPGA Real-Time Baseball Simulator
-- DE10-Lite FPGA + VHDL
-- 31-state FSM, VGA rendering, UART communication
-- Real-time sensor integration
+#### R3Bin – Intelligent Waste Sorting System
 
-### IoT Distributed Smart Home System
-- Arduino + MQTT + FastAPI + MySQL + Next.js
-- Real-time monitoring and control system
-- Distributed architecture with event-driven design
+ATmega16, Raspberry Pi 5, TensorFlow Lite, UART, I2C/TWI, computer vision, and electromechanical automation.
 
-### Graph-Based Exploration Game Engine
-- C++ game engine using custom data structures
-- BFS and Dijkstra pathfinding
-- Modular and theme-agnostic design
+#### FPGA Real-Time Baseball Simulator
+
+DE10-Lite FPGA, VHDL, VGA rendering, UART communication, and a custom 31-state Moore FSM.
+
+#### IoT Distributed Smart Home System
+
+Arduino, MQTT, FastAPI, MySQL, and Next.js for real-time monitoring and control.
 
 ---
 
-## Contact
-- LinkedIn: https://linkedin.com/in/ricardo-moran-avila
-- Email: a01661056@tec.mx
+### Technical Skills
+
+**Programming:** C, C++, Python, VHDL, Assembly (AVR/ATmega16), MATLAB
+
+**Embedded Systems:** ATmega16, Arduino, UART, I2C/TWI, ADC, EEPROM, Sensor Integration
+
+**Digital Design:** FPGA Development, Finite State Machines, Digital Logic
+
+**Tools:** Quartus Prime, ModelSim, Microchip Studio, Proteus, FastAPI, MySQL, Git
+
+---
+
+### Contact
+
+**LinkedIn:** linkedin.com/in/ricardo-moran-avila
+
+**Email:** ricardomoran2706@gmail.com
