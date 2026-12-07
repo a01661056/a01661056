@@ -1,21 +1,21 @@
 # Ricardo Morán Ávila
 
 **Robotics & Digital Systems Engineering Student**<br>
-Tecnológico de Monterrey · Mexico City, Mexico<br>
+Tecnológico de Monterrey CCM · Mexico City, Mexico<br>
 Intelligent Robotics, Autonomous Systems & AI
 
 [LinkedIn](https://www.linkedin.com/in/ricardo-moran-avila/) · [Email](mailto:ricardomoran2706@gmail.com)
 
 ## About Me
 
-I study Robotics and Digital Systems Engineering at Tecnológico de Monterrey. My project work spans embedded systems, radar perception, computer vision, digital design, and integration across hardware and software. My coursework adds foundations in signals, control, and networking.
+I am a Robotics and Digital Systems Engineering student at Tecnológico de Monterrey CCM with experience in embedded systems, radar perception, sensor fusion, computer vision, digital signal processing, digital design, control systems, networking, and hardware/software integration.
 
-I’m interested in how perception, decision-making, and control help robots interact with the physical world. I plan to focus on intelligent robotics in the final three semesters of my degree.
+My interests include intelligent robotics, humanoid robots, autonomous vehicles, and artificial intelligence. I want to understand how perception, decision-making, and control enable robots to interpret and interact autonomously with the physical world.
 
 ## Education
 
 **B.S. in Robotics and Digital Systems Engineering**<br>
-Tecnológico de Monterrey, Campus Ciudad de México · August 2024 - June 2028 (expected)<br>
+Tecnológico de Monterrey CCM · August 2024 – June 2028<br>
 **GPA:** 98.6/100 · **Academic Talent Scholarship**
 
 ## Featured Projects
@@ -53,14 +53,15 @@ Tecnológico de Monterrey, Campus Ciudad de México · August 2024 - June 2028 (
 
 ## Technical Skills
 
-| Area | Project experience and academic foundations |
+| Area | Skills and Technologies |
 | --- | --- |
-| Programming | C, C++, Python, VHDL, JavaScript/TypeScript, and SQL. AVR assembly and MATLAB in coursework. |
-| Perception and signal processing | OpenCV and on-device inference, coordinate transforms, heuristic detection-level fusion, spatiotemporal data association, multi-object tracking, motion prediction, and statistical signal analysis. Kalman filtering was evaluated offline and omitted from the final FMR tracker. |
-| Embedded and digital systems | STM32 and FreeRTOS, ATmega16, Raspberry Pi, and FPGA design. ADC/DMA, GPIO, PWM, interrupts, timers, finite state machines, and sensor and actuator integration. |
-| Communications and networking | UART, SPI, I²C, BLE and Wi-Fi integration, MQTT, HTTPS/TLS, and protocol design. [FMR’s separate network simulation](https://github.com/a01661056/fmr-intelligent-perimeter-monitoring/tree/main/networking) used Cisco Packet Tracer, IPv4/VLSM, static routing, DHCP, and NAT/PAT. |
-| Software development | React, Node.js, Firebase Realtime Database, FastAPI, MySQL, Next.js, Capacitor, REST APIs, and Git/GitHub. |
-| Foundations and tools | Control systems, signals and systems, modeling and simulation, data structures, and digital logic. STM32CubeIDE/CubeMX, Quartus Prime, MATLAB, and Xcode. |
+| Programming | C, C++, Python, VHDL, JavaScript, TypeScript, SQL, AVR Assembly, MATLAB |
+| Perception and Signal Processing | Computer vision, OpenCV, TensorFlow Lite, machine learning inference, sensor fusion, heuristic detection-level fusion, coordinate transformations, spatiotemporal data association, multi-object tracking, motion prediction, digital signal processing, statistical signal analysis |
+| Embedded and Digital Systems | STM32, FreeRTOS, ATmega16, Raspberry Pi, FPGA design, ADC, DMA, GPIO, PWM, interrupts, timers, finite state machines, sensor and actuator integration |
+| Communications and Networking | UART, SPI, I²C, BLE, Wi-Fi, MQTT, HTTPS/TLS, protocol design |
+| [Industrial Network Design and Simulation](https://github.com/a01661056/fmr-intelligent-perimeter-monitoring/tree/main/networking) | Cisco Packet Tracer, Ethernet, Wi-Fi, IPv4/VLSM, static routing, DHCP, NAT/PAT |
+| Software Development | React, Node.js, Firebase Realtime Database, FastAPI, MySQL, Next.js, Capacitor, REST APIs, Git, GitHub |
+| Engineering Foundations and Tools | Control systems, signals and systems, modeling and simulation, data structures, digital logic, STM32CubeIDE, STM32CubeMX, Quartus Prime, Xcode |
 
 ## Engineering Interests
 
@@ -68,8 +69,6 @@ I’m interested in humanoid robotics, autonomous vehicles, autonomous mobile ro
 
 ## Languages
 
-Spanish (native) · English (IELTS Academic 8.5) · French (DELF B1)
-
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/ricardo-moran-avila/) · [ricardomoran2706@gmail.com](mailto:ricardomoran2706@gmail.com)
+- Spanish — Native.
+- English — IELTS Academic 8.5 (C2).
+- French — DELF B1.
