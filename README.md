@@ -59,7 +59,7 @@ Tecnológico de Monterrey CCM · August 2024 – June 2028<br>
 | Perception and Signal Processing | Computer vision, OpenCV, TensorFlow Lite, machine learning inference, sensor fusion, heuristic detection-level fusion, coordinate transformations, spatiotemporal data association, multi-object tracking, motion prediction, digital signal processing, statistical signal analysis |
 | Embedded and Digital Systems | STM32, FreeRTOS, ATmega16, Raspberry Pi, FPGA design, ADC, DMA, GPIO, PWM, interrupts, timers, finite state machines, sensor and actuator integration |
 | Communications and Networking | UART, SPI, I²C, BLE, Wi-Fi, MQTT, HTTPS/TLS, protocol design |
-| [Industrial Network Design and Simulation](https://github.com/a01661056/fmr-intelligent-perimeter-monitoring/tree/main/networking) | Cisco Packet Tracer, Ethernet, Wi-Fi, IPv4/VLSM, static routing, DHCP, NAT/PAT |
+| Industrial Network Design and Simulation | Cisco Packet Tracer, Ethernet, Wi-Fi, IPv4/VLSM, static routing, DHCP, NAT/PAT |
 | Software Development | React, Node.js, Firebase Realtime Database, FastAPI, MySQL, Next.js, Capacitor, REST APIs, Git, GitHub |
 | Engineering Foundations and Tools | Control systems, signals and systems, modeling and simulation, data structures, digital logic, STM32CubeIDE, STM32CubeMX, Quartus Prime, Xcode |
 
